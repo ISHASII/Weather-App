@@ -12,7 +12,7 @@ class WeatherController extends Controller
     {
         $city = $request->get('city', 'Jakarta');
         $weatherData = null;
-        $localTimeFormatted = null; // 🕒 Variabel tambahan
+        $localTimeFormatted = null;
 
         $apiKey = env('OPENWEATHER_API_KEY');
 
